@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#28372f">
+  <title>Dear Nayyab — 21 Little Pages of You</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grain"></div>
+
+  <main class="app">
+
+    <!-- COVER -->
+    <section class="cover-screen" id="coverScreen">
+      <div class="cover-decoration cover-flower">✿</div>
+      <div class="cover-decoration cover-star">✧</div>
+      <div class="cover-decoration cover-leaf">❧</div>
+
+      <div class="cover-book">
+        <div class="cover-inner">
+          <p class="cover-small">A PERSONAL JOURNAL</p>
+          <div class="cover-line"></div>
+          <p class="cover-pretitle">a little something for</p>
+          <h1 class="cover-name">Nayyab<span>.</span></h1>
+          <p class="cover-title">21 Little Pages of You</p>
+          <div class="cover-flower-art">❀</div>
+          <p class="cover-bottom">made with love, by your Sarkar</p>
+          <div class="cover-date">01 — 01 — 2027</div>
+        </div>
+      </div>
+
+      <p class="cover-instruction">A journal waiting to be opened...</p>
+      <button class="open-journal-btn" id="openJournal">
+        <span>Open your journal</span>
+        <span class="button-arrow">↗</span>
+      </button>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="journal-screen hidden" id="journalScreen">
+      <header class="journal-header">
+        <div class="header-brand">dear nayyab <span>✿</span></div>
+        <div class="header-count" id="headerCount">PAGE 01 / 21</div>
+      </header>
+
+      <div class="journal-stage">
+        <div class="paper-shadow"></div>
+
+        <article class="journal-page" id="journalPage">
+          <div class="page-topline">
+            <span class="page-category" id="pageCategory">A LITTLE THOUGHT</span>
+            <span class="page-number" id="pageNumber">01</span>
+          </div>
+
+          <div class="page-content">
+            <p class="question-line" id="questionLine"></p>
+
+            <div class="answer-area" id="answerArea">
+              <h2 class="answer-title" id="answerTitle"></h2>
+              <div class="image-frame" id="imageFrame">
+                <img id="answerImage" src="" alt="">
+                <span class="image-corner corner-one"></span>
+                <span class="image-corner corner-two"></span>
+                <span class="image-corner corner-three"></span>
+                <span class="image-corner corner-four"></span>
+              </div>
+            </div>
+
+            <div class="message-area" id="messageArea">
+              <div class="message-rule"></div>
+              <p class="message-text" id="messageText"></p>
+              <span class="message-signature">— from your Sarkar ♡</span>
+            </div>
+          </div>
+
+          <div class="page-footer">
+            <span>little things, big feelings</span>
+            <span class="footer-flower">✿</span>
+          </div>
+        </article>
+
+        <div class="page-side-note" id="sideNote">a memory in the making</div>
+      </div>
+
+      <div class="journal-controls">
+        <button class="nav-btn" id="prevBtn" aria-label="Previous page">←</button>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>YOUR LITTLE JOURNAL</span>
+            <span id="progressText">1 of 21</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+        <button class="nav-btn next-btn" id="nextBtn" aria-label="Next page">→</button>
+      </div>
+
+      <p class="tap-hint" id="tapHint">Take your time. There's no rush ♡</p>
+    </section>
+
+    <!-- FINAL COUNTDOWN -->
+    <section class="ending-screen hidden" id="endingScreen">
+      <div class="ending-paper">
+        <div class="ending-flower">✿</div>
+        <p class="ending-overline">AND THAT'S NOT ALL...</p>
+        <h2 class="ending-title">One more thing,<br><em>Nayyab.</em></h2>
+        <p class="ending-message">
+          21 little pages, but still a million things left to say.
+        </p>
+
+        <div class="countdown-block">
+          <span class="countdown-number">21</span>
+          <span class="countdown-label">DAYS LEFT</span>
+        </div>
+
+        <p class="birthday-date">01 . 01 . 2027</p>
+        <div class="ending-divider">❧</div>
+        <p class="ending-footer">Until your day arrives... ♡</p>
+        <p class="ending-sign">With love, always<br><span>Your Sarkar</span></p>
+      </div>
+
+      <button class="restart-btn" id="restartBtn">Read the journal again ↺</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
